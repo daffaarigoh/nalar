@@ -1,0 +1,4405 @@
+{
+  "seconds": 71.16,
+  "results": [
+    {
+      "id": "V001a",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9964362578658122,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.998017404631745,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V001b",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9964062478882589,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9865413915742164,
+      "request_kind_alternatives": [
+        "bug",
+        "change_request"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V002a",
+      "team": "PRODUCT",
+      "request_kind": "new_feature",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9964513586555301,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.6507447510758462,
+      "request_kind_alternatives": [
+        "new_feature",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 716,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V002b",
+      "team": "PRODUCT",
+      "request_kind": "new_feature",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9962057804752424,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9916848908485153,
+      "request_kind_alternatives": [
+        "master_data",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 717,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V003a",
+      "team": "EBS_ORACLE",
+      "request_kind": "new_feature",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9967920447556574,
+      "team_alternatives": [
+        "APP_DEV",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9982730406617473,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 707,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V003b",
+      "team": "EBS_ORACLE",
+      "request_kind": "new_feature",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9971624994431341,
+      "team_alternatives": [
+        "APP_DEV",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9984271955428518,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V004a",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9968485678645881,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9985158719235099,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V004b",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9967456303626347,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.998533472530744,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 713,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V005a",
+      "team": "PRODUCT",
+      "request_kind": "new_feature",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9962052773110945,
+      "team_alternatives": [
+        "APP_DEV",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9986826609039763,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V005b",
+      "team": "PRODUCT",
+      "request_kind": "new_feature",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9969093737699064,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9742398018394854,
+      "request_kind_alternatives": [
+        "change_request",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 712,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V006a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "new_feature",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.8597789485392413,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9979126714153908,
+      "request_kind_alternatives": [
+        "data_correction",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V006b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "new_feature",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.5133381220898054,
+      "team_alternatives": [
+        "APP_DEV",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9986652650766662,
+      "request_kind_alternatives": [
+        "data_correction",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V007a",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9961462368239816,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9984388608904827,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V007b",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9971046883603517,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9986584944395939,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V008a",
+      "team": "EBS_ORACLE",
+      "request_kind": "new_feature",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9420515294207683,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9985853063323141,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V008b",
+      "team": "EBS_ORACLE",
+      "request_kind": "new_feature",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.8113485739593852,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9984877318180618,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 717,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V009a",
+      "team": "PRODUCT",
+      "request_kind": "new_feature",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9807282964403551,
+      "team_alternatives": [
+        "APP_DEV",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9961310942657822,
+      "request_kind_alternatives": [
+        "change_request",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V009b",
+      "team": "PRODUCT",
+      "request_kind": "new_feature",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9846297967082517,
+      "team_alternatives": [
+        "APP_DEV",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9538338093084104,
+      "request_kind_alternatives": [
+        "change_request",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V010a",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9969535245100465,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9984668850850436,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V010b",
+      "team": "APP_DEV",
+      "request_kind": "new_feature",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9969538953812185,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "new_feature",
+      "request_kind_confidence": 0.9985778782316892,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V011a",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9965071338059269,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9451840802567093,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V011b",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9963101131874915,
+      "team_alternatives": [
+        "NETSEC_INFRA",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9471282104437674,
+      "request_kind_alternatives": [
+        "change_request",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V012a",
+      "team": "EBS_ORACLE",
+      "request_kind": "change_request",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969734940337547,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.8404134088880906,
+      "request_kind_alternatives": [
+        "configuration",
+        "access"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V012b",
+      "team": "EBS_ORACLE",
+      "request_kind": "change_request",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.997395021711822,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9978312436693197,
+      "request_kind_alternatives": [
+        "configuration",
+        "access"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V013a",
+      "team": "PRODUCT",
+      "request_kind": "change_request",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9964581341481876,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9258257991337919,
+      "request_kind_alternatives": [
+        "master_data",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V013b",
+      "team": "PRODUCT",
+      "request_kind": "change_request",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9966070934472869,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.8041815537363892,
+      "request_kind_alternatives": [
+        "master_data",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 711,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V014a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "change_request",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.993746580300475,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.4756563026702307,
+      "request_kind_alternatives": [
+        "configuration",
+        "data_correction"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V014b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "change_request",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9929434348273602,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.8819347480742397,
+      "request_kind_alternatives": [
+        "bug",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V015a",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9974144980949062,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9974583157716023,
+      "request_kind_alternatives": [
+        "new_feature",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V015b",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9971308863750512,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9971677919845482,
+      "request_kind_alternatives": [
+        "new_feature",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V016a",
+      "team": "EBS_ORACLE",
+      "request_kind": "change_request",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.995956140431945,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9879023292792112,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 712,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V016b",
+      "team": "EBS_ORACLE",
+      "request_kind": "change_request",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969394025361554,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9975894317609717,
+      "request_kind_alternatives": [
+        "configuration",
+        "bug"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V017a",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9870313045720438,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9979767713685762,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 711,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V017b",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.8329416535056592,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "NETSEC_INFRA"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9904221216053999,
+      "request_kind_alternatives": [
+        "configuration",
+        "master_data"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V018a",
+      "team": "PRODUCT",
+      "request_kind": "change_request",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9946756409399927,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.6198562552959536,
+      "request_kind_alternatives": [
+        "master_data",
+        "data_correction"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V018b",
+      "team": "PRODUCT",
+      "request_kind": "change_request",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9903683616516428,
+      "team_alternatives": [
+        "APP_DEV",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.7129697304389427,
+      "request_kind_alternatives": [
+        "master_data",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 724,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V019a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "change_request",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.46725154723762213,
+      "team_alternatives": [
+        "APP_DEV",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9980022526073168,
+      "request_kind_alternatives": [
+        "configuration",
+        "new_feature"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V019b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "change_request",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.936774703130742,
+      "team_alternatives": [
+        "APP_DEV",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9737875814061098,
+      "request_kind_alternatives": [
+        "master_data",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V020a",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9962602695524104,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9569159171861079,
+      "request_kind_alternatives": [
+        "configuration",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 712,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V020b",
+      "team": "APP_DEV",
+      "request_kind": "change_request",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9961001731015747,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "change_request",
+      "request_kind_confidence": 0.9763496013291932,
+      "request_kind_alternatives": [
+        "configuration",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": true
+    },
+    {
+      "id": "V021a",
+      "team": "EBS_ORACLE",
+      "request_kind": "bug",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.99699735139945,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "SERVER_INFRA"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9566981030559462,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "data_correction"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 719,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V021b",
+      "team": "EBS_ORACLE",
+      "request_kind": "bug",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9973025565478097,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9781883874914492,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V022a",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9958515387821666,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9976056987689821,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V022b",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9966488671786475,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9978762740249795,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 719,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V023a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "bug",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9941155479824936,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9950838421577379,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 715,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V023b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "bug",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9833839082080484,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.997344219720821,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V024a",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9832049650484849,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9897371587409232,
+      "request_kind_alternatives": [
+        "data_correction",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V024b",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9958904109829767,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.4600172761908488,
+      "request_kind_alternatives": [
+        "data_correction",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 707,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V025a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "bug",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9950053458379972,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9972914655094244,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V025b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "bug",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9945948752779837,
+      "team_alternatives": [
+        "PRODUCT",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.996993513915634,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V026a",
+      "team": "EBS_ORACLE",
+      "request_kind": "bug",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9968562401175697,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9973808252236156,
+      "request_kind_alternatives": [
+        "configuration",
+        "change_request"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 686,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V026b",
+      "team": "EBS_ORACLE",
+      "request_kind": "bug",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9972178387219297,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9974994581572072,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V027a",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9964010819306106,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9940862818163577,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V027b",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9964373154416887,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9958206434581421,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 718,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V028a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "bug",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9974322185672825,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.90257189161786,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V028b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "bug",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9978018050546168,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9370662928475924,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 728,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V029a",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9949921276234677,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9976549600274044,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V029b",
+      "team": "APP_DEV",
+      "request_kind": "bug",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9940536894923221,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.7384228767669843,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 722,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V030a",
+      "team": "EBS_ORACLE",
+      "request_kind": "bug",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9972192602765068,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.9776398366187999,
+      "request_kind_alternatives": [
+        "access",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V030b",
+      "team": "EBS_ORACLE",
+      "request_kind": "bug",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9970397545332264,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9726898156264352,
+      "request_kind_alternatives": [
+        "bug",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V031a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "data_correction",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9537831763444039,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9980393627832438,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V031b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "data_correction",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9650284655217548,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9979355936628818,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V032a",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9970609944822205,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9979859696599958,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 706,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V032b",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9971431206600205,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9981047535918086,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V033a",
+      "team": "APP_DEV",
+      "request_kind": "data_correction",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9967817609792032,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9981818108083162,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 715,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V033b",
+      "team": "APP_DEV",
+      "request_kind": "data_correction",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9965431967160081,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9982866187741696,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 711,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V034a",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969419294909369,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "bug",
+      "request_kind_confidence": 0.7612345623358057,
+      "request_kind_alternatives": [
+        "data_correction",
+        "configuration"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 546,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V034b",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9957283444633408,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9964391118223919,
+      "request_kind_alternatives": [
+        "bug",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V035a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "data_correction",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.8530389446131594,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.997773688498131,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 719,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V035b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "data_correction",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9370687500716376,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9977159099944349,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V036a",
+      "team": "APP_DEV",
+      "request_kind": "data_correction",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.7932971507494108,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9980528483687143,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V036b",
+      "team": "APP_DEV",
+      "request_kind": "data_correction",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.5306942542941031,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9979000633514356,
+      "request_kind_alternatives": [
+        "bug",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 722,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V037a",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9967751197807599,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9979891325206663,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V037b",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9970426302557461,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9984094949243214,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 699,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V038a",
+      "team": "APP_DEV",
+      "request_kind": "data_correction",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9946466259116568,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9975797849189534,
+      "request_kind_alternatives": [
+        "master_data",
+        "bug"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 715,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V038b",
+      "team": "APP_DEV",
+      "request_kind": "data_correction",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9966458539450659,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9981543191918375,
+      "request_kind_alternatives": [
+        "master_data",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 719,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V039a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.42818737270335455,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9975627668687826,
+      "request_kind_alternatives": [
+        "master_data",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 716,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V039b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "data_correction",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.6090981569519436,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.7548172509219448,
+      "request_kind_alternatives": [
+        "master_data",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V040a",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969480883879445,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9980381006133305,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V040b",
+      "team": "EBS_ORACLE",
+      "request_kind": "data_correction",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9967916184242859,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "data_correction",
+      "request_kind_confidence": 0.9978606027883795,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V041a",
+      "team": "EBS_ORACLE",
+      "request_kind": "access",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9962993397740533,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9967142773648612,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V041b",
+      "team": "EBS_ORACLE",
+      "request_kind": "access",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969459008861713,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9962390373685837,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V042a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "access",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9970680996496172,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9963226834300052,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V042b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "access",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9969757673683143,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.997046276512795,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V043a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "access",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9973863595736049,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9960741627924963,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 688,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V043b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "access",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9977149749577608,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9783384608438326,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V044a",
+      "team": "SERVER_INFRA",
+      "request_kind": "access",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.5161204347641758,
+      "team_alternatives": [
+        "SERVER_INFRA",
+        "NETSEC_INFRA"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9965425793764922,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V044b",
+      "team": "SERVER_INFRA",
+      "request_kind": "access",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.38861665004288504,
+      "team_alternatives": [
+        "NETSEC_INFRA",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9969163547092803,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V045a",
+      "team": "APP_DEV",
+      "request_kind": "access",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9961215387389138,
+      "team_alternatives": [
+        "PRODUCT",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9967045127528907,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V045b",
+      "team": "APP_DEV",
+      "request_kind": "access",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9959891623683077,
+      "team_alternatives": [
+        "PRODUCT",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9967706650452678,
+      "request_kind_alternatives": [
+        "new_feature",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 722,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V046a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "access",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9966560246683621,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.6464091866996732,
+      "request_kind_alternatives": [
+        "new_feature",
+        "access"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V046b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "access",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9971703038924972,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.582047840025324,
+      "request_kind_alternatives": [
+        "new_feature",
+        "access"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V047a",
+      "team": "EBS_ORACLE",
+      "request_kind": "access",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9971717332363486,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9970733389130619,
+      "request_kind_alternatives": [
+        "report",
+        "provisioning"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 718,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V047b",
+      "team": "EBS_ORACLE",
+      "request_kind": "access",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969640954200528,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9972241568010776,
+      "request_kind_alternatives": [
+        "report",
+        "provisioning"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V048a",
+      "team": "SERVER_INFRA",
+      "request_kind": "access",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.8708186337642888,
+      "team_alternatives": [
+        "NETSEC_INFRA",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9964225798467965,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V048b",
+      "team": "SERVER_INFRA",
+      "request_kind": "access",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.5003322803196651,
+      "team_alternatives": [
+        "NETSEC_INFRA",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9969552343787937,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 703,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V049a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "access",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9932728022915929,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9950045278874686,
+      "request_kind_alternatives": [
+        "master_data",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 717,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V049b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "access",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9949413603918292,
+      "team_alternatives": [
+        "PRODUCT",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.909683038197262,
+      "request_kind_alternatives": [
+        "configuration",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V050a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "access",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9973585840975989,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9965940527471905,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V050b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "access",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9973757734697613,
+      "team_alternatives": [
+        "NETSEC_INFRA",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "access",
+      "request_kind_confidence": 0.9967828218534371,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 714,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V051a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9975168496755401,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9966296472324544,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V051b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.997620761056292,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9977892769624213,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 712,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V052a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9969062711647488,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9970919721436514,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 714,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V052b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9971010360545497,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9973450004237094,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V053a",
+      "team": "SERVER_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9970025963961984,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9632957979160923,
+      "request_kind_alternatives": [
+        "new_feature",
+        "change_request"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V053b",
+      "team": "SERVER_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9970174145405964,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9714313069180784,
+      "request_kind_alternatives": [
+        "change_request",
+        "new_feature"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V054a",
+      "team": "EBS_ORACLE",
+      "request_kind": "configuration",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9968291246047059,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.987778328778012,
+      "request_kind_alternatives": [
+        "master_data",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V054b",
+      "team": "EBS_ORACLE",
+      "request_kind": "configuration",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9967163939359707,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.99558299628359,
+      "request_kind_alternatives": [
+        "master_data",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 697,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V055a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "configuration",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9945876241566187,
+      "team_alternatives": [
+        "PRODUCT",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9936865549057008,
+      "request_kind_alternatives": [
+        "master_data",
+        "provisioning"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V055b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "configuration",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9943784320615827,
+      "team_alternatives": [
+        "PRODUCT",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9903181721942125,
+      "request_kind_alternatives": [
+        "master_data",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 723,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V056a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9973411285376887,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9974126200160278,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 689,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V056b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9974835000921148,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9978084748055283,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 713,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V057a",
+      "team": "SERVER_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.6834577271286733,
+      "team_alternatives": [
+        "SERVER_INFRA",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9975760785706012,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V057b",
+      "team": "SERVER_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.6078821905289777,
+      "team_alternatives": [
+        "SERVER_INFRA",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9979929023654927,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 727,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V058a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9967430079441595,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9812477018822698,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "access"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 719,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V058b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "configuration",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.99664082346333,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9792985410065616,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "access"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V059a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "configuration",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9945313260889955,
+      "team_alternatives": [
+        "PRODUCT",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "configuration",
+      "request_kind_confidence": 0.9972518149485721,
+      "request_kind_alternatives": [
+        "new_feature",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V059b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "configuration",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9946386081808208,
+      "team_alternatives": [
+        "PRODUCT",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.5792420402749153,
+      "request_kind_alternatives": [
+        "configuration",
+        "new_feature"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V060a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9975379099981098,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.8154070218796338,
+      "request_kind_alternatives": [
+        "configuration",
+        "provisioning"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V060b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "configuration",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9976755428781215,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9077048401920846,
+      "request_kind_alternatives": [
+        "configuration",
+        "provisioning"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V061a",
+      "team": "APP_DEV",
+      "request_kind": "report",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9963078948516523,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9965454274608139,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V061b",
+      "team": "APP_DEV",
+      "request_kind": "report",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9960225150272476,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9957112402409697,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 715,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V062a",
+      "team": "EBS_ORACLE",
+      "request_kind": "report",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.996913185282421,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9961243753647963,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V062b",
+      "team": "EBS_ORACLE",
+      "request_kind": "report",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9970613015625915,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.995725010657507,
+      "request_kind_alternatives": [
+        "new_feature",
+        "change_request"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V063a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "report",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9971283529674461,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9969604477441967,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 711,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V063b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "report",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9972818932350248,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9970027725941869,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V064a",
+      "team": "SERVER_INFRA",
+      "request_kind": "report",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9968620425312824,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9960191376754846,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 685,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V064b",
+      "team": "SERVER_INFRA",
+      "request_kind": "report",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.996854802404922,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.995951330102023,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 716,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V065a",
+      "team": "PRODUCT",
+      "request_kind": "report",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9964598079908641,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9965699141255563,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 716,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V065b",
+      "team": "PRODUCT",
+      "request_kind": "report",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9961734387588573,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9960741508952823,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V066a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "report",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9946664176575484,
+      "team_alternatives": [
+        "PRODUCT",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9946064892625412,
+      "request_kind_alternatives": [
+        "new_feature",
+        "change_request"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 706,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V066b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "report",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9945302950232419,
+      "team_alternatives": [
+        "NETSEC_INFRA",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9970950688712149,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 707,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V067a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "report",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9970469569736288,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.5845270699266549,
+      "request_kind_alternatives": [
+        "provisioning",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 702,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V067b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "report",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.997496073543662,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.4746155672293385,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V068a",
+      "team": "EBS_ORACLE",
+      "request_kind": "report",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9959544793467288,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9958443425243249,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V068b",
+      "team": "EBS_ORACLE",
+      "request_kind": "report",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9961562126284701,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9960258230252529,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V069a",
+      "team": "PRODUCT",
+      "request_kind": "report",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9965362548166777,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9882006257572874,
+      "request_kind_alternatives": [
+        "new_feature",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 704,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V069b",
+      "team": "PRODUCT",
+      "request_kind": "report",
+      "team_pred": "PRODUCT",
+      "team_confidence": 0.9964405731287056,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9962223057773735,
+      "request_kind_alternatives": [
+        "new_feature",
+        "master_data"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 701,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V070a",
+      "team": "SERVER_INFRA",
+      "request_kind": "report",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9969812107270333,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.9961547348177541,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 716,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V070b",
+      "team": "SERVER_INFRA",
+      "request_kind": "report",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9970895498650614,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "report",
+      "request_kind_confidence": 0.996440926839587,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 718,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V071a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "provisioning",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9934897863658264,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9967366537961099,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V071b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "provisioning",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9911580447137491,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9971940074908601,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 722,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V072a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9975298898194678,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9970452177745686,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 707,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V072b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9976392779904257,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9973265215628729,
+      "request_kind_alternatives": [
+        "report",
+        "master_data"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 698,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V073a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9970809577107229,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9966643467009474,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V073b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9973534927226027,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9969816969369244,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 719,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V074a",
+      "team": "SERVER_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9971892193025744,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9967554950605145,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V074b",
+      "team": "SERVER_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9973949304811075,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9973219903210667,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 718,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V075a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9974869411792251,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.8804647967004893,
+      "request_kind_alternatives": [
+        "provisioning",
+        "master_data"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V075b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9975482019675398,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.8824263189551679,
+      "request_kind_alternatives": [
+        "provisioning",
+        "master_data"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 711,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V076a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9937618397469018,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9968169052156567,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V076b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9964469135560459,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9969661673496565,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V077a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9974580388798302,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9970083736693944,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V077b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9973851081726818,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9974892325123453,
+      "request_kind_alternatives": [
+        "report",
+        "master_data"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V078a",
+      "team": "SERVER_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9970392593812594,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9967445670694085,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V078b",
+      "team": "SERVER_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9971659006418915,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9970550084668939,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 688,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V079a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9977717708195124,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9966877586152268,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 702,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V079b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "provisioning",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9971303499448562,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9969400970496388,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V080a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9948789821353667,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9965027679852473,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 704,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V080b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "provisioning",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.996473071210375,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.9964559060005044,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 717,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V081a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9970949109172846,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9971722707673067,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V081b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9969693674935791,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9971278835621405,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 711,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V082a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "troubleshoot",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9975007510093878,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9950370608253174,
+      "request_kind_alternatives": [
+        "provisioning",
+        "bug"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 706,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V082b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "troubleshoot",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9974748665599721,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "provisioning",
+      "request_kind_confidence": 0.7095018681434159,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "master_data"
+      ],
+      "status": "confirm",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": true,
+      "requires_head_review": false
+    },
+    {
+      "id": "V083a",
+      "team": "SERVER_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.996784414961109,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9966090025867468,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V083b",
+      "team": "SERVER_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.997439990765929,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9967732294342002,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 688,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V084a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9969695729579632,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9968867061255126,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V084b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9968612735582795,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9970979725187807,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 704,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V085a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "troubleshoot",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9976669116031681,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9970813219909606,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V085b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "troubleshoot",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9974750940929858,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9968371051720705,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V086a",
+      "team": "SERVER_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9971711735838377,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9965690579634882,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 705,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V086b",
+      "team": "SERVER_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.841710021422598,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "NETSEC_INFRA"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9966801165591325,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V087a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9950165210402312,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9967414153282679,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V087b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9973080889065693,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9974529639298031,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V088a",
+      "team": "PROD_HELPDESK",
+      "request_kind": "troubleshoot",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.997419290705801,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9968470199397912,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V088b",
+      "team": "PROD_HELPDESK",
+      "request_kind": "troubleshoot",
+      "team_pred": "PROD_HELPDESK",
+      "team_confidence": 0.9977733346161226,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9971216728199166,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V089a",
+      "team": "SERVER_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9972673996924387,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9969903263404762,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 706,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V089b",
+      "team": "SERVER_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "SERVER_INFRA",
+      "team_confidence": 0.9648986137459324,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9968285997857524,
+      "request_kind_alternatives": [
+        "bug",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V090a",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9967619171656995,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9968352374815894,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 687,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V090b",
+      "team": "NETSEC_INFRA",
+      "request_kind": "troubleshoot",
+      "team_pred": "NETSEC_INFRA",
+      "team_confidence": 0.9969176621952914,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "troubleshoot",
+      "request_kind_confidence": 0.9969831209149795,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V091a",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9969233179744025,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9970400358790147,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 713,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V091b",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9970022271749649,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.99679823237095,
+      "request_kind_alternatives": [
+        "configuration",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 701,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V092a",
+      "team": "APP_DEV",
+      "request_kind": "master_data",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9963227603236782,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9971174740109995,
+      "request_kind_alternatives": [
+        "new_feature",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V092b",
+      "team": "APP_DEV",
+      "request_kind": "master_data",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9960393522577059,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.998050023622449,
+      "request_kind_alternatives": [
+        "change_request",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 722,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V093a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "master_data",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.994462159836205,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9952600381179626,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V093b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "master_data",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9947444928115897,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9970597450826362,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V094a",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9967244788467131,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.996338738547951,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 684,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V094b",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9397531837491417,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9965528359449896,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 764,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V095a",
+      "team": "APP_DEV",
+      "request_kind": "master_data",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9959428760014969,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9968468356974048,
+      "request_kind_alternatives": [
+        "report",
+        "troubleshoot"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 706,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V095b",
+      "team": "APP_DEV",
+      "request_kind": "master_data",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9960830512556901,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9962914148373474,
+      "request_kind_alternatives": [
+        "configuration",
+        "troubleshoot"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 720,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V096a",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9928540354107296,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9967168642755471,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 716,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V096b",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9901333993077566,
+      "team_alternatives": [
+        "APP_DEV",
+        "SOLUTION_DELIVERY"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9964600834365838,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V097a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "master_data",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9665910002165158,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9973640175976957,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "unclear",
+      "elapsed_ms": 710,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V097b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "master_data",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.7907468204265607,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9975823663554583,
+      "request_kind_alternatives": [
+        "new_feature",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 714,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V098a",
+      "team": "APP_DEV",
+      "request_kind": "master_data",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.9913660356890543,
+      "team_alternatives": [
+        "PROD_HELPDESK",
+        "EBS_ORACLE"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9966488888767013,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 706,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V098b",
+      "team": "APP_DEV",
+      "request_kind": "master_data",
+      "team_pred": "APP_DEV",
+      "team_confidence": 0.970532398718868,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "PROD_HELPDESK"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9967835096503884,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 721,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V099a",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9971009395336966,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "PRODUCT"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9968053840684742,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 708,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V099b",
+      "team": "EBS_ORACLE",
+      "request_kind": "master_data",
+      "team_pred": "EBS_ORACLE",
+      "team_confidence": 0.9971695388728387,
+      "team_alternatives": [
+        "SOLUTION_DELIVERY",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9966730841080578,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "high",
+      "clarity": "clear",
+      "elapsed_ms": 719,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V100a",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "master_data",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9924596806865977,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.9969673025030226,
+      "request_kind_alternatives": [
+        "report",
+        "configuration"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    },
+    {
+      "id": "V100b",
+      "team": "SOLUTION_DELIVERY",
+      "request_kind": "master_data",
+      "team_pred": "SOLUTION_DELIVERY",
+      "team_confidence": 0.9938601791127046,
+      "team_alternatives": [
+        "EBS_ORACLE",
+        "APP_DEV"
+      ],
+      "request_kind_pred": "master_data",
+      "request_kind_confidence": 0.996443220745913,
+      "request_kind_alternatives": [
+        "troubleshoot",
+        "report"
+      ],
+      "status": "review",
+      "clarity": "clear",
+      "elapsed_ms": 709,
+      "requires_approval": false,
+      "requires_head_review": false
+    }
+  ]
+}

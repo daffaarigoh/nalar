@@ -1,0 +1,41 @@
+﻿id,stratum,facility_name,alias,city,type,ownership,reference_url,expected
+JBD-01,Jakarta Pusat,RSUD Tarakan,,Jakarta Pusat,rumah_sakit,pemerintah,https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt,match
+JBD-02,Jakarta Pusat,RS St. Carolus,,Jakarta Pusat,rumah_sakit,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=17,match
+JBD-03,Jakarta Pusat,Puskesmas Kemayoran,,Jakarta Pusat,puskesmas,pemerintah,https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd,match
+JBD-04,Jakarta Pusat,Klinik Pratama Citra Medika,,Jakarta Pusat,klinik,swasta,https://www.chubb.com/content/dam/chubb-sites/chubb-com/id-id/lei-new-assets/rumah-sakit-rekanan/rumah-sakit-rekanan-pemegang-kartu-admedika-group-november-2026.pdf#page=75,match
+JBD-05,Jakarta Utara,RSUD Koja,,Jakarta Utara,rumah_sakit,pemerintah,https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt,match
+JBD-06,Jakarta Utara,RS Atma Jaya,,Jakarta Utara,rumah_sakit,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=26,match
+JBD-07,Jakarta Utara,Puskesmas Koja,,Jakarta Utara,puskesmas,pemerintah,https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd,match
+JBD-08,Jakarta Utara,Klinik Gading Utama,,Jakarta Utara,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=25,match
+JBD-09,Jakarta Barat,RSUD Cengkareng,,Jakarta Barat,rumah_sakit,pemerintah,https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt,match
+JBD-10,Jakarta Barat,RS Royal Taruma,,Jakarta Barat,rumah_sakit,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=15,match
+JBD-11,Jakarta Barat,Puskesmas Kalideres,,Jakarta Barat,puskesmas,pemerintah,https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd,match
+JBD-12,Jakarta Barat,Klinik Pratama Yakrija,,Jakarta Barat,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=13,match
+JBD-13,Jakarta Selatan,RSUD Pasar Minggu,,Jakarta Selatan,rumah_sakit,pemerintah,https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt,match
+JBD-14,Jakarta Selatan,Mayapada Hospital Jakarta Selatan,,Jakarta Selatan,rumah_sakit,swasta,https://mayapadahospital.com/file/investor/SRAJ_Laporan-Tahunan_2024_LKA.pdf#page=58,match
+JBD-15,Jakarta Selatan,Puskesmas Jagakarsa,,Jakarta Selatan,puskesmas,pemerintah,https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd,match
+JBD-16,Jakarta Selatan,Klinik Nayaka Husada Gatot Subroto,,Jakarta Selatan,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=19,match
+JBD-17,Jakarta Timur,RSUD Budhi Asih,,Jakarta Timur,rumah_sakit,pemerintah,https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt,match
+JBD-18,Jakarta Timur,RS Columbia Asia Pulomas,,Jakarta Timur,rumah_sakit,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=24,match
+JBD-19,Jakarta Timur,Puskesmas Kramat Jati,,Jakarta Timur,puskesmas,pemerintah,https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd,match
+JBD-20,Jakarta Timur,Klinik Prima Medika,,Jakarta Timur,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=23,match
+JBD-21,Kota Bogor,RSUD Kota Bogor,,Kota Bogor,rumah_sakit,pemerintah,https://rsud.kotabogor.go.id/,match
+JBD-22,Kota Bogor,RS PMI Bogor,,Kota Bogor,rumah_sakit,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf,match
+JBD-23,Kota Bogor,Puskesmas Sempur,,Kota Bogor,puskesmas,pemerintah,https://kotabogor.go.id/detail/perangkat-daerah,match
+JBD-24,Kota Bogor,Klinik Pertamina IHC Bogor,,Kota Bogor,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=32,match
+JBD-25,Kabupaten Bogor,RSUD Bakti Pajajaran,RSUD Cibinong,Kabupaten Bogor,rumah_sakit,pemerintah,https://rsudbaktipajajaran.bogorkab.go.id/,match
+JBD-26,Kabupaten Bogor,RS Hermina Mekarsari,,Kabupaten Bogor,rumah_sakit,swasta,https://herminahospitals.com/id/branch,match
+JBD-27,Kabupaten Bogor,Puskesmas Darmaga,,Kabupaten Bogor,puskesmas,pemerintah,https://dinkes.bogorkab.go.id/layanan/Puskesmas,match
+JBD-28,Kabupaten Bogor,Klinik Pratama Citama Gaveri,,Kabupaten Bogor,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=32,match
+JBD-29,Depok,RSUD Khidmat Sehat Afiat,,Kota Depok,rumah_sakit,pemerintah,https://rsudksa.depok.go.id/ikuti-akun-resmi-medsos-rsud-kisa/,match
+JBD-30,Depok,RS Mitra Keluarga Depok,,Kota Depok,rumah_sakit,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf,match
+JBD-31,Depok,Puskesmas Beji,,Kota Depok,puskesmas,pemerintah,https://dinkes.depok.go.id/User/detail/maklumat-uptd-puskesmas-beji,match
+JBD-32,Depok,Klinik Bhakti Jaya,,Kota Depok,klinik,swasta,https://www.inhealth.co.id/assets/collections/doc/provider-idm-mei-2025_compressed-685526e46ddee.pdf#page=9,match
+JBD-33,Tangerang Raya,RSUD Balaraja,,Kabupaten Tangerang,rumah_sakit,pemerintah,https://rsudbalaraja.tangerangkab.go.id/profil-konten/310,match
+JBD-34,Tangerang Raya,Mayapada Hospital Tangerang,,Kota Tangerang,rumah_sakit,swasta,https://www.youtube.com/watch?v=o4EpSRC_UnY,match
+JBD-35,Tangerang Raya,Puskesmas Pondok Pucung,,Kota Tangerang Selatan,puskesmas,pemerintah,https://simpus.tangerangselatankota.go.id/pondokaren.php,match
+JBD-36,Tangerang Raya,Klinik Pamulang Medical Centre,,Kota Tangerang Selatan,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=9,match
+JBD-37,Bekasi Raya,RSUD Kabupaten Bekasi,,Kabupaten Bekasi,rumah_sakit,pemerintah,https://rsud.bekasikab.go.id/,match
+JBD-38,Bekasi Raya,RS Mitra Keluarga Bekasi Timur,,Kota Bekasi,rumah_sakit,swasta,https://www.mitrakeluarga.com/cabang/mitra-keluarga-bekasi-timur-0h5b3,match
+JBD-39,Bekasi Raya,Puskesmas Babelan I,,Kabupaten Bekasi,puskesmas,pemerintah,https://skm.bekasikab.go.id/site/instansi?id_instansi_jenis=6,match
+JBD-40,Bekasi Raya,Klinik Pertamina IHC Jatiwaringin,,Kota Bekasi,klinik,swasta,https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=41,match

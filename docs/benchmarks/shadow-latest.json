@@ -1,0 +1,250 @@
+[
+  {
+    "title": "Kontrol",
+    "score": 92,
+    "official": "pass",
+    "failed": [],
+    "decision": "review",
+    "confidence": 0.9697324241575419,
+    "agreement": false,
+    "conflict": false,
+    "elapsed_ms": 248
+  },
+  {
+    "title": "Tanpa stempel",
+    "score": 83,
+    "official": "pass",
+    "failed": [],
+    "decision": "review",
+    "confidence": 0.9910359783603919,
+    "agreement": false,
+    "conflict": false,
+    "elapsed_ms": 248
+  },
+  {
+    "title": "Tanpa tanda tangan",
+    "score": 75,
+    "official": "fail",
+    "failed": [
+      "authorization"
+    ],
+    "decision": "fail",
+    "confidence": 0.995272591189438,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 238
+  },
+  {
+    "title": "Tanpa otorisasi",
+    "score": 57,
+    "official": "fail",
+    "failed": [
+      "authorization"
+    ],
+    "decision": "fail",
+    "confidence": 0.995272591189438,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 216
+  },
+  {
+    "title": "Buram",
+    "score": 92,
+    "official": "fail",
+    "failed": [
+      "image_readable"
+    ],
+    "decision": "fail",
+    "confidence": 0.9958431674721806,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 226
+  },
+  {
+    "title": "Terpotong",
+    "score": 92,
+    "official": "fail",
+    "failed": [
+      "image_readable"
+    ],
+    "decision": "fail",
+    "confidence": 0.9958431674721806,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 232
+  },
+  {
+    "title": "Nama kosong",
+    "score": 92,
+    "official": "fail",
+    "failed": [
+      "patient_name"
+    ],
+    "decision": "fail",
+    "confidence": 0.9958777101926849,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 233
+  },
+  {
+    "title": "Jenis lain",
+    "score": 92,
+    "official": "fail",
+    "failed": [
+      "document_type"
+    ],
+    "decision": "fail",
+    "confidence": 0.9951839938117097,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 226
+  },
+  {
+    "title": "Tanpa tanggal mulai",
+    "score": 82,
+    "official": "fail",
+    "failed": [
+      "dates_valid",
+      "date_consistency",
+      "issue_date_reasonable"
+    ],
+    "decision": "fail",
+    "confidence": 0.9960777734652884,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 247
+  },
+  {
+    "title": "Durasi berbeda",
+    "score": 87,
+    "official": "fail",
+    "failed": [
+      "date_consistency"
+    ],
+    "decision": "fail",
+    "confidence": 0.9958253988786024,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 224
+  },
+  {
+    "title": "Tanggal terbalik",
+    "score": 92,
+    "official": "fail",
+    "failed": [
+      "date_consistency"
+    ],
+    "decision": "fail",
+    "confidence": 0.9956180079488666,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 218
+  },
+  {
+    "title": "Tanpa nomor surat",
+    "score": 92,
+    "official": "pass",
+    "failed": [],
+    "decision": "review",
+    "confidence": 0.9697324241575419,
+    "agreement": false,
+    "conflict": false,
+    "elapsed_ms": 225
+  },
+  {
+    "title": "Tanpa nomor izin",
+    "score": 92,
+    "official": "pass",
+    "failed": [],
+    "decision": "review",
+    "confidence": 0.9697324241575419,
+    "agreement": false,
+    "conflict": false,
+    "elapsed_ms": 211
+  },
+  {
+    "title": "Tanpa alamat",
+    "score": 92,
+    "official": "pass",
+    "failed": [],
+    "decision": "review",
+    "confidence": 0.9697324241575419,
+    "agreement": false,
+    "conflict": false,
+    "elapsed_ms": 244
+  },
+  {
+    "title": "Tanpa penerbit",
+    "score": 79,
+    "official": "fail",
+    "failed": [
+      "issuer_present"
+    ],
+    "decision": "fail",
+    "confidence": 0.9960853251461873,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 222
+  },
+  {
+    "title": "Tanpa pernyataan",
+    "score": 92,
+    "official": "fail",
+    "failed": [
+      "sick_statement"
+    ],
+    "decision": "fail",
+    "confidence": 0.9956094310495724,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 217
+  },
+  {
+    "title": "Kontrol \u00b7 direktori cocok",
+    "score": 100,
+    "official": "pass",
+    "failed": [],
+    "decision": "pass",
+    "confidence": 0.9953435380951163,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 216
+  },
+  {
+    "title": "Tanpa stempel \u00b7 direktori cocok",
+    "score": 91,
+    "official": "pass",
+    "failed": [],
+    "decision": "review",
+    "confidence": 0.678073387804019,
+    "agreement": false,
+    "conflict": false,
+    "elapsed_ms": 221
+  },
+  {
+    "title": "Tanpa tanda tangan \u00b7 direktori cocok",
+    "score": 83,
+    "official": "fail",
+    "failed": [
+      "authorization"
+    ],
+    "decision": "fail",
+    "confidence": 0.9947463697057797,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 223
+  },
+  {
+    "title": "Buram \u00b7 direktori cocok",
+    "score": 100,
+    "official": "fail",
+    "failed": [
+      "image_readable"
+    ],
+    "decision": "fail",
+    "confidence": 0.9949334503079178,
+    "agreement": true,
+    "conflict": false,
+    "elapsed_ms": 218
+  }
+]

@@ -1,0 +1,415 @@
+{
+  "version": "jabodetabek-40-v1",
+  "created_date": "2026-12-09",
+  "sampling": "Stratified convenience sample fixed before live testing; not a random population sample.",
+  "limitations": [
+    "20 hospitals, 10 puskesmas, 10 clinics; not population weighted.",
+    "10 geographic strata, four facilities per stratum; excludes Kepulauan Seribu.",
+    "All 40 are positive cases: measures retrieval coverage, not false-positive rate.",
+    "Public reference pages establish listed facility/name/location; do not prove current license or operating status.",
+    "Names and expected locations fixed independently of tested API responses."
+  ],
+  "cases": [
+    {
+      "stratum": "Jakarta Pusat",
+      "facility_name": "RSUD Tarakan",
+      "city": "Jakarta Pusat",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt",
+      "id": "JBD-01",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Pusat",
+      "facility_name": "RS St. Carolus",
+      "city": "Jakarta Pusat",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=17",
+      "id": "JBD-02",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Pusat",
+      "facility_name": "Puskesmas Kemayoran",
+      "city": "Jakarta Pusat",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd",
+      "id": "JBD-03",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Pusat",
+      "facility_name": "Klinik Pratama Citra Medika",
+      "city": "Jakarta Pusat",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/id-id/lei-new-assets/rumah-sakit-rekanan/rumah-sakit-rekanan-pemegang-kartu-admedika-group-november-2026.pdf#page=75",
+      "id": "JBD-04",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Utara",
+      "facility_name": "RSUD Koja",
+      "city": "Jakarta Utara",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt",
+      "id": "JBD-05",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Utara",
+      "facility_name": "RS Atma Jaya",
+      "city": "Jakarta Utara",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=26",
+      "id": "JBD-06",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Utara",
+      "facility_name": "Puskesmas Koja",
+      "city": "Jakarta Utara",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd",
+      "id": "JBD-07",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Utara",
+      "facility_name": "Klinik Gading Utama",
+      "city": "Jakarta Utara",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=25",
+      "id": "JBD-08",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Barat",
+      "facility_name": "RSUD Cengkareng",
+      "city": "Jakarta Barat",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt",
+      "id": "JBD-09",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Barat",
+      "facility_name": "RS Royal Taruma",
+      "city": "Jakarta Barat",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=15",
+      "id": "JBD-10",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Barat",
+      "facility_name": "Puskesmas Kalideres",
+      "city": "Jakarta Barat",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd",
+      "id": "JBD-11",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Barat",
+      "facility_name": "Klinik Pratama Yakrija",
+      "city": "Jakarta Barat",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=13",
+      "id": "JBD-12",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Selatan",
+      "facility_name": "RSUD Pasar Minggu",
+      "city": "Jakarta Selatan",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt",
+      "id": "JBD-13",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Selatan",
+      "facility_name": "Mayapada Hospital Jakarta Selatan",
+      "city": "Jakarta Selatan",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://mayapadahospital.com/file/investor/SRAJ_Laporan-Tahunan_2024_LKA.pdf#page=58",
+      "id": "JBD-14",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Selatan",
+      "facility_name": "Puskesmas Jagakarsa",
+      "city": "Jakarta Selatan",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd",
+      "id": "JBD-15",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Selatan",
+      "facility_name": "Klinik Nayaka Husada Gatot Subroto",
+      "city": "Jakarta Selatan",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=19",
+      "id": "JBD-16",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Timur",
+      "facility_name": "RSUD Budhi Asih",
+      "city": "Jakarta Timur",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/alamat-ukpd-upt",
+      "id": "JBD-17",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Timur",
+      "facility_name": "RS Columbia Asia Pulomas",
+      "city": "Jakarta Timur",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=24",
+      "id": "JBD-18",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Timur",
+      "facility_name": "Puskesmas Kramat Jati",
+      "city": "Jakarta Timur",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://ppid-dinkes.jakarta.go.id/ppid-upt-ukpd",
+      "id": "JBD-19",
+      "expected": "match"
+    },
+    {
+      "stratum": "Jakarta Timur",
+      "facility_name": "Klinik Prima Medika",
+      "city": "Jakarta Timur",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=23",
+      "id": "JBD-20",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kota Bogor",
+      "facility_name": "RSUD Kota Bogor",
+      "city": "Kota Bogor",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://rsud.kotabogor.go.id/",
+      "id": "JBD-21",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kota Bogor",
+      "facility_name": "RS PMI Bogor",
+      "city": "Kota Bogor",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf",
+      "id": "JBD-22",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kota Bogor",
+      "facility_name": "Puskesmas Sempur",
+      "city": "Kota Bogor",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://kotabogor.go.id/detail/perangkat-daerah",
+      "id": "JBD-23",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kota Bogor",
+      "facility_name": "Klinik Pertamina IHC Bogor",
+      "city": "Kota Bogor",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=32",
+      "id": "JBD-24",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kabupaten Bogor",
+      "facility_name": "RSUD Bakti Pajajaran",
+      "city": "Kabupaten Bogor",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://rsudbaktipajajaran.bogorkab.go.id/",
+      "id": "JBD-25",
+      "expected": "match",
+      "alias": "RSUD Cibinong"
+    },
+    {
+      "stratum": "Kabupaten Bogor",
+      "facility_name": "RS Hermina Mekarsari",
+      "city": "Kabupaten Bogor",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://herminahospitals.com/id/branch",
+      "id": "JBD-26",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kabupaten Bogor",
+      "facility_name": "Puskesmas Darmaga",
+      "city": "Kabupaten Bogor",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://dinkes.bogorkab.go.id/layanan/Puskesmas",
+      "id": "JBD-27",
+      "expected": "match"
+    },
+    {
+      "stratum": "Kabupaten Bogor",
+      "facility_name": "Klinik Pratama Citama Gaveri",
+      "city": "Kabupaten Bogor",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=32",
+      "id": "JBD-28",
+      "expected": "match"
+    },
+    {
+      "stratum": "Depok",
+      "facility_name": "RSUD Khidmat Sehat Afiat",
+      "city": "Kota Depok",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://rsudksa.depok.go.id/ikuti-akun-resmi-medsos-rsud-kisa/",
+      "id": "JBD-29",
+      "expected": "match"
+    },
+    {
+      "stratum": "Depok",
+      "facility_name": "RS Mitra Keluarga Depok",
+      "city": "Kota Depok",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf",
+      "id": "JBD-30",
+      "expected": "match"
+    },
+    {
+      "stratum": "Depok",
+      "facility_name": "Puskesmas Beji",
+      "city": "Kota Depok",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://dinkes.depok.go.id/User/detail/maklumat-uptd-puskesmas-beji",
+      "id": "JBD-31",
+      "expected": "match"
+    },
+    {
+      "stratum": "Depok",
+      "facility_name": "Klinik Bhakti Jaya",
+      "city": "Kota Depok",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.inhealth.co.id/assets/collections/doc/provider-idm-mei-2025_compressed-685526e46ddee.pdf#page=9",
+      "id": "JBD-32",
+      "expected": "match"
+    },
+    {
+      "stratum": "Tangerang Raya",
+      "facility_name": "RSUD Balaraja",
+      "city": "Kabupaten Tangerang",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://rsudbalaraja.tangerangkab.go.id/profil-konten/310",
+      "id": "JBD-33",
+      "expected": "match"
+    },
+    {
+      "stratum": "Tangerang Raya",
+      "facility_name": "Mayapada Hospital Tangerang",
+      "city": "Kota Tangerang",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.youtube.com/watch?v=o4EpSRC_UnY",
+      "id": "JBD-34",
+      "expected": "match"
+    },
+    {
+      "stratum": "Tangerang Raya",
+      "facility_name": "Puskesmas Pondok Pucung",
+      "city": "Kota Tangerang Selatan",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://simpus.tangerangselatankota.go.id/pondokaren.php",
+      "id": "JBD-35",
+      "expected": "match"
+    },
+    {
+      "stratum": "Tangerang Raya",
+      "facility_name": "Klinik Pamulang Medical Centre",
+      "city": "Kota Tangerang Selatan",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=9",
+      "id": "JBD-36",
+      "expected": "match"
+    },
+    {
+      "stratum": "Bekasi Raya",
+      "facility_name": "RSUD Kabupaten Bekasi",
+      "city": "Kabupaten Bekasi",
+      "type": "rumah_sakit",
+      "ownership": "pemerintah",
+      "reference_url": "https://rsud.bekasikab.go.id/",
+      "id": "JBD-37",
+      "expected": "match"
+    },
+    {
+      "stratum": "Bekasi Raya",
+      "facility_name": "RS Mitra Keluarga Bekasi Timur",
+      "city": "Kota Bekasi",
+      "type": "rumah_sakit",
+      "ownership": "swasta",
+      "reference_url": "https://www.mitrakeluarga.com/cabang/mitra-keluarga-bekasi-timur-0h5b3",
+      "id": "JBD-38",
+      "expected": "match"
+    },
+    {
+      "stratum": "Bekasi Raya",
+      "facility_name": "Puskesmas Babelan I",
+      "city": "Kabupaten Bekasi",
+      "type": "puskesmas",
+      "ownership": "pemerintah",
+      "reference_url": "https://skm.bekasikab.go.id/site/instansi?id_instansi_jenis=6",
+      "id": "JBD-39",
+      "expected": "match"
+    },
+    {
+      "stratum": "Bekasi Raya",
+      "facility_name": "Klinik Pertamina IHC Jatiwaringin",
+      "city": "Kota Bekasi",
+      "type": "klinik",
+      "ownership": "swasta",
+      "reference_url": "https://www.lgi.co.id/uploads/2026/05/List-Provider-Medicare-Updated-6-Mei-2026.pdf#page=41",
+      "id": "JBD-40",
+      "expected": "match"
+    }
+  ]
+}

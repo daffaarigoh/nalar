@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NALAR Evaluation · Evaluasi keputusan</title>
+<link rel="stylesheet" href="/static/workflows.css">
+<link rel="stylesheet" href="/static/helpdesk.css">
+<link rel="stylesheet" href="/static/evaluation.css">
+<script defer src="/static/evaluation.js"></script></head>
+<body><header><strong>NALAR</strong><nav class="workflows" aria-label="Pilih workflow">
+  <a href="/">Rehat · Surat sakit</a>
+  <a href="/helpdesk">Desk · Helpdesk</a>
+  <a href="/evaluation" aria-current="page">Evaluation</a>
+</nav></header>
+<main>
+<p class="eyebrow">BENCHMARK SINTETIS · 18 DESEMBER 2026</p>
+<h1>Evaluasi keputusan</h1>
+<p>100 skenario dengan dua variasi teks. Setiap pasangan berada dalam kelompok yang sama.</p>
+<div class="controls">
+<label>Kelompok <select id="split"><option value="test">Uji · 160</option><option value="dev">Penyetelan · 40</option></select></label>
+<label>Model untuk detail <select id="model"><option value="candidate">Nemotron revisi</option><option value="original">Nemotron awal</option><option value="qwen">qwen-38</option></select></label>
+</div>
+<p id="loading" role="status">Memuat data…</p>
+<div id="dashboard" hidden>
+<section><h2>Hasil klasifikasi</h2><div id="summary"></div>
+<p class="hint">Persentase dihitung dari respons valid. Kolom persetujuan menunjukkan jumlah kebutuhan yang terlewat / ditambahkan. Label acuan bersifat sementara.</p><p id="confidence"></p></section>
+<section><div class="controls"><h2>Matriks klasifikasi</h2><select id="axis" aria-label="Dimensi"><option value="team">Tim</option><option value="request_kind">Jenis permintaan</option></select></div>
+<p>Baris menunjukkan acuan, kolom menunjukkan prediksi. Pilih angka untuk melihat tiketnya.</p>
+<div id="matrix"></div></section>
+<section><div class="controls"><h2 id="count">Detail tiket</h2><select id="filter" aria-label="Filter tiket"><option value="wrong">Salah klasifikasi</option><option value="all">Semua tiket</option><option value="error">Gangguan layanan</option><option value="approval">Persetujuan terlewat</option></select>
+<button id="export">Unduh CSV</button></div><div id="rows"></div></section>
+<section><h2>Uji ulang batch sintetis</h2>
+<p>Kirim tiket kelompok terpilih satu per satu melalui Helpdesk aktif. Hasil sesi ini terpisah dari benchmark tersimpan.</p>
+<button id="start" type="submit">Mulai batch</button><button id="stop" disabled>Hentikan</button><button id="download" disabled>Unduh hasil</button>
+<p id="progress" role="status"></p><div id="live"></div></section>
+<section><h2>Surat sakit · perbandingan administratif</h2>
+<p id="agreement"></p><p class="hint">Simulasi parameter pemeriksaan. Kesepakatan tidak membuktikan keaslian dokumen atau kondisi pasien. Skor resmi dan keyakinan model berbeda makna.</p>
+<div id="shadow"></div></section>
+</div></main></body></html>

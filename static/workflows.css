@@ -1,0 +1,23 @@
+.workflows {
+  display:flex;
+  margin-left:auto;
+  padding:4px;
+  border:1px solid #c8dfe6;
+  border-radius:16px;
+  background:#f5fafc;
+}
+.workflows a {
+  padding:9px 15px;
+  font:600 14px/1.4 Inter,Arial,sans-serif;
+  color:#225d72;
+  text-align:center;
+  border-radius:12px;
+}
+.workflows a:hover {background:#e2f0f5}
+.workflows a[aria-current] {color:white;background:#166880}
+body[data-phase]:not([data-phase="upload"]) .workflows {display:none}
+@media(max-width:680px) {
+  .brand-area {flex-wrap:wrap}
+  .workflows {width:100%}
+  .workflows a {flex:1;padding:7px 4px;font-size:13px}
+}

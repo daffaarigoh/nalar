@@ -1,0 +1,21 @@
+team,request_kind,title,description
+EBS_ORACLE,access,Tambah responsibility AP,Di Oracle EBS saya sudah bisa login. Tolong tambahkan responsibility AP Inquiry agar bisa melihat faktur.
+NETSEC_INFRA,troubleshoot,VPN sering putus,Koneksi VPN kantor terputus tiap lima menit meski internet rumah stabil. Mohon bantu cek.
+PROD_HELPDESK,provisioning,Perlu monitor tambahan,Mohon sediakan satu monitor baru untuk meja layanan di ruang rapat.
+APP_DEV,bug,Tombol simpan macet,Saat menyimpan stok di web inventaris internal muncul error 500. Kemarin masih normal.
+SERVER_INFRA,configuration,Jadwal backup malam,Atur backup otomatis server arsip setiap pukul 23.00 dengan retensi tujuh hari.
+PRODUCT,new_feature,Usulan fitur untuk roadmap,Mohon tim produk menilai dan memprioritaskan fitur baru langganan keluarga dalam roadmap aplikasi pelanggan.
+SOLUTION_DELIVERY,data_correction,Saldo awal dobel saat cutover,"Pada migrasi awal cabang uji, saldo pembukaan masuk dua kali. Mohon koreksi sebelum go-live."
+EBS_ORACLE,report,Ekspor faktur jatuh tempo,Mohon kirim daftar invoice jatuh tempo bulan lalu dari Oracle Payables dalam CSV.
+APP_DEV,change_request,Ubah batas unggahan,Di aplikasi aset internal sudah ada unggah foto. Naikkan batas dari 2 MB menjadi 5 MB.
+EBS_ORACLE,master_data,Nonaktifkan kode pemasok,Mohon nonaktifkan kode vendor uji yang sudah tidak digunakan di master supplier Oracle EBS.
+PROD_HELPDESK,troubleshoot,Printer ga kedetek,"Printer USB tidak muncul di laptop setelah restart. Kabel sudah dicoba ganti, tetap tidak terbaca."
+NETSEC_INFRA,access,Cabut izin VPN,"Akun uji tidak lagi membutuhkan akses VPN. Tolong cabut izinnya, akun email tetap aktif."
+SERVER_INFRA,provisioning,VM baru untuk staging,Butuh satu mesin virtual baru dengan RAM 8 GB untuk lingkungan staging. Mohon disediakan.
+APP_DEV,new_feature,Buat aplikasi reservasi,Kami belum punya sistem pemesanan ruang rapat. Mohon buat aplikasi web internal untuk reservasi ruangan.
+PRODUCT,change_request,Revisi alur paket berlangganan,Mohon tim produk memprioritaskan perubahan alur perpanjangan paket yang sudah ada di roadmap produk pelanggan.
+SOLUTION_DELIVERY,configuration,Setup saat rollout cabang,Mohon konfigurasi paket implementasi kasir di cabang baru sebagai bagian rollout sebelum go-live Jumat.
+EBS_ORACLE,bug,Posting jurnal gagal,"Hak akses sudah benar, tetapi setiap posting jurnal di Oracle EBS General Ledger muncul pesan unexpected error."
+APP_DEV,data_correction,Salah jumlah penerimaan,"Di aplikasi gudang internal transaksi uji tercatat 120 unit, seharusnya 12. Tolong perbaiki transaksi itu saja."
+SERVER_INFRA,report,Rekap kapasitas storage,Bisa kirim laporan pemakaian disk seluruh server virtual selama tiga bulan terakhir? Tidak perlu tambah kapasitas.
+APP_DEV,master_data,Tambah satuan kemasan,Tolong tambahkan KARTON ke daftar referensi satuan barang di aplikasi inventaris internal agar bisa dipilih di semua transaksi.

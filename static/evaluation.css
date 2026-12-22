@@ -1,0 +1,18 @@
+header,.controls{flex-wrap:wrap}
+.controls{display:flex;align-items:center;gap:14px;margin:14px 0}
+.controls>*{margin:0}
+select{font:inherit;background:white;color:#21485c;padding:9px;border:1px solid #b7d2da;border-radius:9px}
+section{margin-bottom:18px;padding:22px}
+section>div:not(.controls){overflow:auto;margin-top:14px;max-height:460px}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:left;font-size:13px}
+td,th{padding:10px 12px;border-bottom:1px solid #e4edf1;white-space:nowrap}
+th{position:sticky;top:0;background:#edf5f8;z-index:1}
+#matrix td:first-child,#matrix th:first-child{position:sticky;left:0;background:#edf5f8;font-weight:600}
+#matrix th:first-child{z-index:2}
+td.hit{background:#d9f4e9}
+td.miss{background:#ffe5d9}
+td button{padding:0;width:100%;text-decoration:underline}
+#rows td:nth-child(2),#live td:nth-child(2){white-space:normal;min-width:245px}
+#confidence,#agreement,#progress{margin-top:14px;color:#185a70;font-weight:600}
+#start{margin-top:12px}
+@media(max-width:600px){section{padding:14px}header{font-size:13px;gap:8px}td,th{padding:8px;font-size:12px}}

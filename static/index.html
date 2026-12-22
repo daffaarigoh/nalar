@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#007d8b">
+  <meta name="description" content="Upload a photo or PDF to check your sick leave letter.">
+  <title>NALAR Rehat · Document check</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css?v=rehat-score-19">
+  <script src="/static/app.js?v=nalar-1" defer></script>
+<link rel="stylesheet" href="/static/workflows.css">
+</head>
+<body class="rehat-window" data-phase="upload" data-pane="result">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-4 4 4-4 4 4M4 16v4h16v-4"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M3 12h18"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h12M4 20h8"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/></symbol>
+  </svg>
+  <div class="brand-area">
+    <a class="brand" href="/" aria-label="NALAR Rehat home"><span class="brand-mark" aria-hidden="true"><span class="brand-sheet"></span><span class="brand-clip"></span></span><span class="brand-name">NALAR</span></a>
+    <nav class="workflows" aria-label="Pilih workflow" lang="id">
+  <a href="/" aria-current="page">Rehat · Surat sakit</a>
+  <a href="/helpdesk">Desk · Helpdesk</a>
+  <a href="/evaluation">Evaluation</a>
+</nav>
+    <div class="file-context" id="file-context" hidden><p id="output-title">Document checked</p><p class="filename" id="file-name" lang=""></p></div>
+    <div class="toolbar-actions" id="result-actions" hidden>
+      <button class="icon-button" id="delete-run" type="button" aria-label="Delete result" hidden><svg aria-hidden="true"><use href="#i-trash"/></svg></button>
+      <button class="primary" id="change-file" type="button" aria-label="Check another file"><svg aria-hidden="true"><use href="#i-plus"/></svg>New file</button>
+    </div>
+  </div>
+  <main class="page-body" id="app" aria-busy="false">
+    <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/bmp,image/tiff,image/gif,image/heic,image/heif,application/pdf,.jpg,.jpeg,.jfif,.png,.webp,.bmp,.tif,.tiff,.gif,.heic,.heif,.pdf" hidden>
+    <div class="connection-notice" id="connection-notice" hidden><p id="connection-message"></p><button class="text-button" id="check-connection" type="button">Try again</button></div>
+    <section class="intake" id="intake" aria-labelledby="intake-title">
+      <div class="welcome-copy">
+      <div class="intro"><h1 id="intake-title">Check a sick<span class="title-break"></span><span class="title-accent"> leave letter</span></h1><p>Upload a document to view its assessment and extracted text.</p></div>
+      <div class="hero-art">
+        <div class="hero-scene" aria-hidden="true"><div class="scene-respond"><div class="scene-float">
+          <span class="scene-halo"></span><span class="scene-back"></span>
+          <div class="scene-front-group"><div class="scene-paper"><span class="scene-medical"></span><span class="scene-heading"></span><span class="scene-rule"></span><span class="scene-lines"></span><span class="scene-last"></span><span class="scene-scan"></span></div><span class="scene-clip"></span></div>
+          <span class="scene-badge"><svg><use href="#i-scan"/></svg></span>
+        </div></div></div>
+      </div>
+      </div>
+      <div class="intake-card" role="region" aria-label="Document upload">
+        <div id="upload-controls">
+          <h2 class="upload-card-title">Upload document</h2><p class="upload-card-subtitle">One file at a time</p>
+          <button class="dropzone" id="dropzone" type="button" aria-label="Choose a document or drop a file"><span class="upload-icon" aria-hidden="true"><span class="upload-front"><svg><use href="#i-upload"/></svg></span></span><span class="drop-prompt">Drop your file here</span></button>
+          <button class="primary intake-action" id="add-file" type="button"><svg aria-hidden="true"><use href="#i-plus"/></svg>Add file</button>
+          <p class="upload-limits">JPG, PNG, WEBP, BMP, TIFF, GIF, HEIC, PDF · Max. 10 MB<br>Multi-page PDF supported</p>
+        </div>
+        <div class="processing" id="result-progress" role="status" hidden>
+          <div class="file-animation" aria-hidden="true"><div class="anim-paper"><span class="anim-lines"></span><span class="scan-beam"></span></div><span class="file-extension" id="file-extension">FILE</span></div>
+          <div class="progress-number" id="upload-percentage" hidden></div>
+          <div class="transfer-track" id="upload-track" role="progressbar" aria-label="Document check in progress"><div class="transfer-fill" id="upload-fill"></div></div>
+          <h2 id="progress-title">Uploading document</h2><p class="progress-filename" id="progress-filename" lang=""></p><p id="progress-note">Please wait.</p>
+        </div>
+        <div class="retry-box" id="retry-box" hidden><p id="retry-message"></p><div class="retry-actions"><button class="primary" id="retry-button" type="button">Try again</button><button class="text-button" id="replace-file" type="button">Choose another file</button></div></div>
+      </div>
+    </section>
+    <section class="output" id="result-view" aria-labelledby="output-title" hidden>
+      <div class="workspace">
+        <div class="workspace-tabs" role="tablist" aria-label="Document sections">
+          <button class="pane-tab document-tab" id="pane-tab-document" type="button" role="tab" data-pane-choice="document" aria-selected="false" aria-controls="file-preview" tabindex="-1">Document</button>
+          <button class="pane-tab" id="pane-tab-result" type="button" role="tab" data-pane-choice="result" aria-selected="true" aria-controls="result-panel">Check result</button>
+          <button class="pane-tab" id="pane-tab-ocr" type="button" role="tab" data-pane-choice="ocr" aria-selected="false" aria-controls="ocr-panel" tabindex="-1">Extracted text</button>
+          <span class="result-badge" id="result-badge"></span>
+        </div>
+        <section class="panel preview-panel" id="file-preview" aria-labelledby="preview-title"><header class="panel-heading"><h2 id="preview-title"><svg aria-hidden="true"><use href="#i-file"/></svg>Document</h2><span class="panel-meta" id="file-size"></span></header><div class="preview-scroll scroll-region" id="preview-media" role="region" aria-label="Scrollable document preview" tabindex="0"></div></section>
+        <div class="analysis-content" id="analysis-content">
+          <section class="decision-panel" id="result-panel" role="tabpanel" aria-labelledby="pane-tab-result"><div class="decision-content scroll-region" id="result-content" role="region" aria-label="Scrollable check result" aria-live="polite" tabindex="0"></div><div class="retry-box result-retry" id="result-retry-box" hidden><p id="result-retry-message"></p><button class="text-button" id="result-retry-button" type="button">Try again</button></div></section>
+          <section class="ocr-panel" id="ocr-panel" role="tabpanel" aria-labelledby="pane-tab-ocr" hidden><h2 class="sr-only" id="ocr-title">Extracted text</h2><div class="ocr-scroll scroll-region" role="region" aria-label="Scrollable OCR text" tabindex="0"><pre id="ocr-text" lang=""></pre></div><div class="ocr-hint">Text in the original document language.</div></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog class="delete-dialog" id="delete-dialog" aria-labelledby="delete-title" aria-describedby="delete-description" aria-busy="false">
+    <button class="delete-close" id="delete-close" type="button" aria-label="Close delete confirmation"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="delete-emblem" aria-hidden="true"><svg><use href="#i-trash"/></svg></div>
+    <div class="delete-body">
+    <h2 id="delete-title">Delete this file and result?</h2>
+    <p class="delete-description" id="delete-description">This will permanently delete the uploaded file and its check result.</p>
+    <p class="delete-file"><svg aria-hidden="true"><use href="#i-file"/></svg><span id="delete-filename" lang=""></span></p>
+    <p class="delete-error" id="delete-error" role="alert" hidden></p>
+    </div>
+    <div class="delete-actions"><button class="delete-cancel" id="delete-cancel" type="button" autofocus>Cancel</button><button class="primary delete-confirm" id="delete-confirm" type="button">Delete file</button></div>
+  </dialog>
+  <div class="toast" id="toast" role="alert" hidden></div>
+</body>
+</html>

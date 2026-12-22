@@ -1,0 +1,36 @@
+@import url('/static/typography.css');
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(125deg,#e5f3f6,#f7fafc 55%,#dfedf5);min-height:100vh;color:#233e50;font:15px/1.55 Inter,Arial,sans-serif}
+header,main{max-width:1140px;margin:auto;padding:24px}
+header{flex-wrap:wrap}header,footer,article{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header strong{font-size:19px}
+header span{color:#8bb2be;margin:0 6px}
+a,.eyebrow,b{color:#156780;text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,p,dd{margin:0}
+h1{font-size:clamp(32px,5vw,46px);letter-spacing:-.045em}
+h2{font-size:20px;letter-spacing:-.02em}
+p,small{color:#536c7b}
+.eyebrow,label{font-weight:650;font-size:13px}
+.eyebrow{letter-spacing:.12em}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+form,section{background:white;border:1px solid #dae6eb;border-radius:22px;padding:clamp(18px,3vw,32px);box-shadow:0 12px 36px #23445508;min-width:0}
+label{display:block;margin:20px 0 7px}
+small{float:right;font-size:12px;font-weight:400}
+input,textarea,button{font:inherit;color:inherit;border-radius:10px}
+input,textarea{width:100%;padding:12px;border:1px solid #c7d7df;resize:vertical}
+:focus-visible{outline:3px solid #70b5cc;outline-offset:2px}
+.hint,.alt{font-size:13px;margin-top:8px}
+footer{margin-top:24px;flex-wrap:wrap}
+button{cursor:pointer;border:none;background:transparent;padding:12px 8px;font-weight:600}
+button[type=submit]{background:#196d85;color:white;padding:13px 18px}
+button:disabled{opacity:.6;cursor:wait}
+#message{margin-top:22px;border-radius:12px;padding:15px;background:#edf5f8;color:#345b70}
+#message[data-status=high]{background:#e2f6ef;color:#12604b}
+#message:is([data-status=review],[data-status=confirm]){background:#fff3da;color:#80510e}
+#message[data-status=error]{background:#fff0ed;color:#922f27}
+#result>div{padding:20px 0;border-bottom:1px solid #dde7eb}
+article{font-size:18px;font-weight:650;flex-wrap:wrap}
+dl{display:grid;grid-template-columns:1fr auto;gap:8px;font-size:14px}
+dd{font-weight:bold;text-align:right}
+@media(max-width:760px){.columns{grid-template-columns:1fr}header,main{padding:16px}header strong{font-size:16px}}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "description": "Data rekaan untuk pengujian lokal. Seluruh respons disimulasikan tanpa pencarian internet.",
+  "doctor": "dr. Riana Testavia",
+  "facility": "Klinik Melati",
+  "city": "Depok",
+  "cases": [
+    {"id":"S01","scenario":"Profil di situs resmi","title":"Profil Dokter","snippet":"dr. Riana Testavia","official_text":"dr. Riana Testavia\nJadwal praktik di Klinik Melati, Depok.","expected":100},
+    {"id":"S02","scenario":"Jadwal di situs resmi","title":"Jadwal Dokter","snippet":"dr. Riana Testavia","official_text":"dr. Riana Testavia\nPraktik di Klinik Melati, Depok setiap Senin.","expected":100},
+    {"id":"S03","scenario":"Profil dokter di faskes lain","title":"dr. Riana Testavia","snippet":"Dokter umum di Klinik Cemara","expected":75},
+    {"id":"S04","scenario":"Nama dan faskes hanya di direktori pihak ketiga","title":"dr. Riana Testavia","snippet":"Jadwal praktik di Klinik Melati, Depok","expected":75},
+    {"id":"S05","scenario":"Sarjana kedokteran di laman kampus","title":"Riana Testavia, S.Ked.","education":true,"expected":50},
+    {"id":"S06","scenario":"Koas di laman kampus","title":"Riana Testavia · Koas","education":true,"expected":50},
+    {"id":"S07","scenario":"Nama tanpa konteks medis","title":"Riana Testavia","snippet":"Pemenang lomba fotografi","expected":25},
+    {"id":"S08","scenario":"Gelar akademik nonmedis","title":"Dr. Riana Testavia, M.T.","snippet":"Fakultas Teknik","expected":25},
+    {"id":"S09","scenario":"Pencarian selesai tanpa hasil","expected":0},
+    {"id":"S10","scenario":"Hanya nama depan yang sama","title":"dr. Riana Puspita","snippet":"Klinik Melati, Depok","expected":0},
+    {"id":"S11","scenario":"Kuota Lisa habis","error":"quota_exceeded","expected":null,"expected_status":"quota_exceeded"},
+    {"id":"S12","scenario":"Layanan kehabisan waktu","error":"read_timeout","expected":null,"expected_status":"lookup_error"},
+    {"id":"S13","scenario":"Nama terlalu singkat","doctor":"dr. Riana","expected":null,"expected_status":"insufficient_name"},
+    {"id":"S14","scenario":"Nama dokter tidak dicantumkan","doctor":"","expected":null,"expected_status":"unverified"}
+  ]
+}

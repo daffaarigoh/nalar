@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NALAR Desk · Klasifikasi tiket Helpdesk</title>
+<link rel="stylesheet" href="/static/helpdesk.css">
+<script defer src="/static/helpdesk.js?v=4"></script>
+<link rel="stylesheet" href="/static/workflows.css">
+</head>
+<body>
+<header><strong>NALAR</strong><nav class="workflows" aria-label="Pilih workflow" lang="id">
+  <a href="/">Rehat · Surat sakit</a>
+  <a href="/helpdesk" aria-current="page">Desk · Helpdesk</a>
+  <a href="/evaluation">Evaluation</a>
+</nav></header>
+<main>
+<p class="eyebrow">NEMOTRON 3.5 DECISION 8B</p>
+<h1>Klasifikasi tiket</h1>
+<p>Temukan tim tujuan dan jenis permintaan. Tiket tidak diteruskan otomatis.</p>
+<div class="columns">
+<form autocomplete="off">
+<h2>Detail tiket</h2>
+<label for="title">Judul</label>
+<input id="title" required maxlength="160" placeholder="Contoh: Akses Oracle EBS">
+<label for="description">Deskripsi <small id="count">0 / 1000</small></label>
+<textarea id="description" required maxlength="1000" rows="7" placeholder="Jelaskan aplikasi atau perangkat, kendala, dan bantuan yang dibutuhkan."></textarea>
+<p class="hint">Gunakan data uji anonim. Jangan masukkan kata sandi, data pegawai, atau dokumen HR.</p>
+<footer><button type="submit">Klasifikasikan tiket →</button><button type="reset">Bersihkan</button></footer>
+</form>
+<section aria-live="polite">
+<h2>Rekomendasi</h2>
+<div id="message">Isi detail tiket untuk melihat prediksi dan alternatifnya.</div>
+<div id="result" hidden>
+<div id="team"></div><div id="kind"></div>
+<dl><dt>Perlu persetujuan</dt><dd id="approval"></dd><dt>Perlu tinjauan kepala bagian</dt><dd id="head"></dd></dl>
+<p class="hint" id="note"></p>
+<p class="hint" id="time"></p>
+</div>
+</section>
+</div>
+</main>
+</body></html>

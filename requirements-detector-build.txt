@@ -1,0 +1,6 @@
+# Isolated build only. Install torch/torchvision from the official CPU index first.
+# torch==2.5.1+cpu torchvision==0.20.1+cpu
+timm==1.0.22
+safetensors==0.6.2
+onnx==1.17.0
+onnxruntime==1.23.2
